@@ -1,0 +1,49 @@
+<div style="display: flex; flex-wrap: wrap; padding: 24px">
+  <div style="margin: 1em">
+    <h5 style="margin: 0 0 0.5em 0">Gap=0</h5>
+    <igx-data-chart width="300px" height="300px" [dataSource]="data()">
+      <igx-numeric-y-axis #yAxis1 name="yAxis1"></igx-numeric-y-axis>
+      <igx-category-x-axis #xAxis1 name="xAxis1" label="CountryName" interval="1" gap="0"></igx-category-x-axis>
+      <igx-column-series
+        name="series1a"
+        valueMemberPath="Pop1995"
+        [xAxis]="xAxis1"
+        [yAxis]="yAxis1"
+        brush="rgba(31, 56, 100)"
+        outline="rgba(31, 56, 100)"
+      ></igx-column-series>
+      <igx-column-series
+        name="series1b"
+        valueMemberPath="Pop2005"
+        [xAxis]="xAxis1"
+        [yAxis]="yAxis1"
+        brush="rgba(142, 170, 219)"
+        outline="rgba(142, 170, 219)"
+      ></igx-column-series>
+    </igx-data-chart>
+  </div>
+
+  <div style="margin: 1em">
+    <h5 style="margin: 0 0 0.5em 0">Gap=1</h5>
+    <igx-data-chart width="300px" height="300px" [dataSource]="data()">
+      <igx-numeric-y-axis #yAxis2 name="yAxis2"></igx-numeric-y-axis>
+      <igx-category-x-axis #xAxis2 name="xAxis2" label="CountryName" gap="1"></igx-category-x-axis>
+      <igx-column-series
+        name="series2a"
+        valueMemberPath="Pop1995"
+        [xAxis]="xAxis2"
+        [yAxis]="yAxis2"
+        brush="rgba(31, 56, 100)"
+        outline="rgba(31, 56, 100)"
+      ></igx-column-series>
+      <igx-column-series
+        name="series2b"
+        valueMemberPath="Pop2005"
+        [xAxis]="xAxis2"
+        [yAxis]="yAxis2"
+        brush="rgba(142, 170, 219)"
+        outline="rgba(142, 170, 219)"
+      ></igx-column-series>
+    </igx-data-chart>
+  </div>
+</div>
